@@ -19,6 +19,7 @@ Presenting insights with clarity and purpose
 The program concluded with a capstone case study project that integrates all acquired skills to solve a real-world business problem using data.
 
 📜 Certification 🎓 Successfully earned the Google Data Analytics Certificate.
+ https://www.coursera.org/account/accomplishments/specialization/certificate/0KZK11NZQESA
 
 🎓 Issued by: Google
 📅 Date: August 7, 2025
